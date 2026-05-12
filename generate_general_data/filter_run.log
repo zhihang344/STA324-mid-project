@@ -1,0 +1,17 @@
+=== Stage 1: Loading and scoring all samples ===
+Loaded 100049 samples, 714 unique questions
+Scoring answers...
+
+Top scores: min=83.6, max=99.1, avg=93.2
+Questions where best answer scored < 50: 0/714
+
+=== Stage 2: Model-based judgment (714 questions) ===
+Stage 1 results saved: 714 samples → filtered_data/sft_stage1.jsonl
+Clear wins (no judgment needed): 0
+Close calls (need judgment): 714
+
+Judging 714 close calls...
+  Progress: 50/714
+  Progress: 100/714
+  Progress: 150/714
+  Progress: 200/714

@@ -1,0 +1,17 @@
+==================================================
+数据合成报告
+==================================================
+
+时间: 2026-05-02 10:02:55
+种子数据: /home/ubuntu/12313311/project/synthesize_data/final_reasoning_sft_train.jsonl
+
+--- 方法统计 ---
+  numerical_perturbation: 10 条
+  template_generalization: 10 条
+  combined: 10 条
+  总计: 30 条
+
+--- 质量统计 ---
+  输入总数: 30
+  过滤后: 8
+  过滤率: 73.3%

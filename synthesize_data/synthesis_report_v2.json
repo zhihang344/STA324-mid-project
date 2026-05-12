@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-05-02 09:38:58",
+  "seed_data": "/home/ubuntu/12313311/project/synthesize_data/final_reasoning_sft_train.jsonl",
+  "total_generated": 27,
+  "methods": {
+    "missing_condition": 2,
+    "contradictory_condition": 2,
+    "redundant_condition": 3
+  },
+  "quality": {
+    "total_generated": 27,
+    "normal_filtered": 0,
+    "variant_filtered": 0,
+    "unsolvable_filtered": 7
+  },
+  "final_output": 300
+}

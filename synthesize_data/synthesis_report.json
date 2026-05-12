@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-05-02 10:02:55",
+  "seed_data": "/home/ubuntu/12313311/project/synthesize_data/final_reasoning_sft_train.jsonl",
+  "methods": {
+    "numerical_perturbation": 10,
+    "template_generalization": 10,
+    "combined": 10
+  },
+  "total": 30,
+  "quality": {
+    "输入总数": 30,
+    "过滤后": 8,
+    "过滤率": "73.3%"
+  }
+}
